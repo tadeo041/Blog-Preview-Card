@@ -1,0 +1,181 @@
+body {
+/* Modelo de caja */
+  display: flex;
+
+  /* Flexbox y Grid */
+  justify-content: center;
+  align-items: center;
+
+  /* Dimensiones */
+  height: 100vh;
+
+  /* Márgenes */
+  margin: 0;
+
+  /* Relleno */
+  padding: 0;
+
+  /* Fondos */
+  background-color: hsl(47, 88%, 63%);
+
+  /* Tipografía */
+  font-family: 'Inter', sans-serif;}
+
+.Card {
+/* Modelo de caja */
+  display: flex;
+
+  /* Flexbox y Grid */
+  gap: 24px;
+  align-items: flex-start;
+  flex-direction: column;
+  flex-shrink: 0;
+
+  /* Dimensiones */
+  width: 384px;
+  height: auto;
+
+  /* Relleno */
+  padding: 24px;
+
+  /* Bordes */
+  border: 1px solid #111111;
+  border-radius: 24px;
+
+    /* 📐 Ancho fluido: mínimo 327px, preferido 80vw, máximo 384px */
+  width: clamp(327px, 80vw, 384px);
+
+  /* 📐 Altura fluida: mínimo 501px, preferido 70vh, máximo 522px */
+  height: clamp(501px, 70vh, 522px);
+
+  /* Fondos */
+  background-color: #fff;
+
+  /* Colores y efectos */
+  box-shadow: 8px 8px 0 0 #000;}
+
+  /* 📱 Móvil */
+@media (max-width: 767px) {
+  .Card {
+    max-width: 327px;
+    min-height: auto; /* usa min-height en vez de height para que no se corte */
+  }
+}
+
+/* 💻 Laptop / Desktop */
+@media (min-width: 768px) {
+  .Card {
+    max-width: 384px;
+    min-height: auto;
+  }
+}
+
+.Content {
+/* Modelo de caja */
+  display: flex;
+
+  /* Flexbox y Grid */
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  align-self: stretch;}
+
+.Label {
+/* Modelo de caja */
+  display: flex;
+
+  /* Flexbox y Grid */
+  justify-content: center;
+
+  /* Dimensiones */
+  width: fit-content;
+
+  /* Relleno */
+  padding: 4px 12px;
+
+  /* Bordes */
+  border-radius: 4px;
+
+  /* Fondos */
+
+  background-color: hsl(47, 88%, 63%);}
+
+.Author {
+/* Modelo de caja */
+  display: flex;
+
+  /* Flexbox y Grid */
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;}
+
+.Card-Image {
+/* Dimensiones */
+  width: 100%;
+  height: 200px;
+
+  /* Bordes */
+  border-radius: 10px;
+
+  /* Otras propiedades */
+  object-fit: cover;}
+
+.text-preset-1 {
+/* Márgenes */
+  margin: 0;
+
+  /* Tipografía */
+  font-family: "Figtree", sans-serif;
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 120%;
+
+  /* Colores y efectos */
+  color: #111111;}
+
+.text-preset-2 {
+/* Márgenes */
+  margin: 0;
+
+  /* Tipografía */
+  font-family: "Figtree", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 130%;
+
+  /* Colores y efectos */
+  color: #6B6B6B;}
+
+.text-preset-3 {
+/* Márgenes */
+  margin: 0;
+
+  /* Tipografía */
+  font-family: "Figtree", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 120%;
+
+  /* Colores y efectos */
+  color: #111111;}
+
+.text-preset-3-bold {
+/* Márgenes */
+  margin: 0;
+
+  /* Tipografía */
+  font-family: "Figtree", sans-serif;
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 120%;
+
+  /* Colores y efectos */
+  color: #111111;}
+
+.Image-Avatar {
+/* Dimensiones */
+  width: 32px;
+  height: 32px;
+
+  /* Bordes */
+  border-radius: 32px;}
